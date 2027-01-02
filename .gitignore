@@ -239,3 +239,4 @@ node_modules/
 # Vitest cache and reports
 /frontend/.vitest/
 /frontend/coverage/
+graphify-out/
